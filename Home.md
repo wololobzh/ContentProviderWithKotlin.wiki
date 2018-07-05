@@ -13,11 +13,11 @@ CallLog provider : Permet de récupérer les appels récents
 ***
 Contacts provider : Permet de gérer les contacts du téléphone.
 ***
-Documents provider : 
+Documents provider : Permet de manipuler des fichiers locaux et des fichiers sur le cloud.
 ***
-MediaStore provider : 
+MediaStore provider : Permet de manipuler des fichiers média (Image, vidéo, mp3...)
 ***
-Settings provider :
+Settings provider : 
 ***
 Telephony provider :
 ***
