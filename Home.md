@@ -3,19 +3,19 @@ Welcome to the ContentProviderWithKotlin wiki!
 Liste de content provider fournis par Android :
 
 ***
-AlarmClock provider : 
+AlarmClock provider : Permet de manipuler les alarmes du téléphone.
 ***
-Blockednumber provider :
+Blockednumber provider : Permet de récupérer les numéros bloqués.
 ***
-Calendar provider :
+Calendar provider : Permet de gérer les événements du calendrier.
 ***
-CallLog provider :
+CallLog provider : Permet de récupérer les appels récents
 ***
-Contacts provider :
+Contacts provider : Permet de gérer les contacts du téléphone.
 ***
-Documents provider 
+Documents provider : 
 ***
-MediaStore provider
+MediaStore provider : 
 ***
 Settings provider :
 ***
