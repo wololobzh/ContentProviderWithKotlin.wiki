@@ -17,11 +17,10 @@ Documents provider : Permet de manipuler des fichiers locaux et des fichiers sur
 ***
 MediaStore provider : Permet de manipuler des fichiers média (Image, vidéo, mp3...)
 ***
-Settings provider : 
+Settings provider : Permet de manipuler les données de configuration du téléphone.
 ***
-Telephony provider :
+Telephony provider : Permet de manipuler des données relatives à la téléphonie de l'appareil.
 ***
-UserDictionary provider :
+UserDictionary provider : Permet de manipuler des données relatives au dictionnaire de mots utilisateur.
 ***
-VoicemailContract :
-***
+
